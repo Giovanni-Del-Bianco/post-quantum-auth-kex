@@ -1,0 +1,11 @@
+# Executables (Compiled Binaries)
+auth_kex
+kem
+sig
+
+# Cryptographic Keys (NEVER commit private or public keys to version control)
+*.pem
+
+# Object files and build artifacts
+*.o
+*.a
